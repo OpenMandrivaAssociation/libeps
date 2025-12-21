@@ -15,6 +15,7 @@ Source0:	http://www.inter7.com/eps/%{rname}-%{version}.tar.bz2
 Patch0:		eps-1.5-shared.diff
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
+BuildRequires:	make
 %description
 EPS (Email Parsing System) is intended to give people the ability
 to write their own email processing tools. Whether you want to

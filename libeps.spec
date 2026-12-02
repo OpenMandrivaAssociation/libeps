@@ -7,10 +7,10 @@
 Summary:	EPS (Email Parsing System) library
 Name:		libeps
 Version:	1.5
-Release:	7
+Release:	8
 Group:		System/Libraries
 License:	GPL
-URL:		https://www.inter7.com/
+URL:		https://inter7.com/
 Source0:	http://www.inter7.com/eps/%{rname}-%{version}.tar.bz2
 Patch0:		eps-1.5-shared.diff
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot

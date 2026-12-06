@@ -52,7 +52,7 @@ needed to compile applications such as stegdetect, etc.
 %prep
 
 %setup -q -n %{rname}-%{version}
-%patch0 -p0
+%patch 0 -p0
 
 %build
 
